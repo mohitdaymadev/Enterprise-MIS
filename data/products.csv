@@ -1,0 +1,21 @@
+Product ID,Product,Category,Price,Cost
+P01,Laptop,Computing,42000,31071
+P02,Desktop,Computing,35000,28097
+P03,Monitor,Computing,9000,7166
+P04,Keyboard,Computing,800,622
+P05,Mouse,Computing,450,336
+P06,Smartphone,Mobility,17000,13857
+P07,Tablet,Mobility,21000,17156
+P08,Smartwatch,Mobility,4000,3126
+P09,Power Bank,Mobility,1200,937
+P10,Earbuds,Mobility,2000,1497
+P11,Printer,Office,12000,8645
+P12,Scanner,Office,7500,5734
+P13,Projector,Office,32000,25288
+P14,Shredder,Office,5000,3642
+P15,UPS,Office,4200,3424
+P16,Router,Networking,2500,1870
+P17,Switch,Networking,5500,4114
+P18,Modem,Networking,1800,1305
+P19,Access Point,Networking,3800,3191
+P20,Cable Box,Networking,900,728

@@ -1,0 +1,721 @@
+PO,Month,Branch,Product ID,Product,Supplier,Qty,Unit Cost,Lead Days,Amount
+PO00001,Jan,Bhiwadi,P01,Laptop,Evergreen,126,31071,3,3914946
+PO00002,Jan,Gurugram,P01,Laptop,Evergreen,136,31071,19,4225656
+PO00003,Jan,Jaipur,P01,Laptop,Bharat,95,31071,18,2951745
+PO00004,Feb,Bhiwadi,P01,Laptop,Evergreen,134,31071,16,4163514
+PO00005,Feb,Gurugram,P01,Laptop,Crown,137,31071,9,4256727
+PO00006,Feb,Jaipur,P01,Laptop,Alpha,124,31071,2,3852804
+PO00007,Mar,Bhiwadi,P01,Laptop,Evergreen,101,31071,8,3138171
+PO00008,Mar,Gurugram,P01,Laptop,Alpha,134,31071,12,4163514
+PO00009,Mar,Jaipur,P01,Laptop,Crown,135,31071,3,4194585
+PO00010,Apr,Bhiwadi,P01,Laptop,Alpha,114,31071,10,3542094
+PO00011,Apr,Gurugram,P01,Laptop,Evergreen,123,31071,20,3821733
+PO00012,Apr,Jaipur,P01,Laptop,Crown,95,31071,4,2951745
+PO00013,May,Bhiwadi,P01,Laptop,Bharat,127,31071,18,3946017
+PO00014,May,Gurugram,P01,Laptop,Bharat,126,31071,13,3914946
+PO00015,May,Jaipur,P01,Laptop,Delta,125,31071,15,3883875
+PO00016,Jun,Bhiwadi,P01,Laptop,Alpha,116,31071,10,3604236
+PO00017,Jun,Gurugram,P01,Laptop,Bharat,117,31071,13,3635307
+PO00018,Jun,Jaipur,P01,Laptop,Bharat,112,31071,11,3479952
+PO00019,Jul,Bhiwadi,P01,Laptop,Alpha,129,31071,14,4008159
+PO00020,Jul,Gurugram,P01,Laptop,Evergreen,125,31071,3,3883875
+PO00021,Jul,Jaipur,P01,Laptop,Alpha,93,31071,18,2889603
+PO00022,Aug,Bhiwadi,P01,Laptop,Bharat,103,31071,12,3200313
+PO00023,Aug,Gurugram,P01,Laptop,Alpha,137,31071,17,4256727
+PO00024,Aug,Jaipur,P01,Laptop,Alpha,96,31071,5,2982816
+PO00025,Sep,Bhiwadi,P01,Laptop,Evergreen,94,31071,3,2920674
+PO00026,Sep,Gurugram,P01,Laptop,Delta,111,31071,14,3448881
+PO00027,Sep,Jaipur,P01,Laptop,Evergreen,128,31071,14,3977088
+PO00028,Oct,Bhiwadi,P01,Laptop,Delta,133,31071,11,4132443
+PO00029,Oct,Gurugram,P01,Laptop,Bharat,106,31071,8,3293526
+PO00030,Oct,Jaipur,P01,Laptop,Crown,133,31071,19,4132443
+PO00031,Nov,Bhiwadi,P01,Laptop,Alpha,109,31071,10,3386739
+PO00032,Nov,Gurugram,P01,Laptop,Evergreen,131,31071,17,4070301
+PO00033,Nov,Jaipur,P01,Laptop,Crown,128,31071,4,3977088
+PO00034,Dec,Bhiwadi,P01,Laptop,Evergreen,111,31071,4,3448881
+PO00035,Dec,Gurugram,P01,Laptop,Delta,127,31071,15,3946017
+PO00036,Dec,Jaipur,P01,Laptop,Alpha,97,31071,15,3013887
+PO00037,Jan,Bhiwadi,P02,Desktop,Evergreen,132,28097,20,3708804
+PO00038,Jan,Gurugram,P02,Desktop,Evergreen,112,28097,17,3146864
+PO00039,Jan,Jaipur,P02,Desktop,Bharat,112,28097,3,3146864
+PO00040,Feb,Bhiwadi,P02,Desktop,Evergreen,147,28097,20,4130259
+PO00041,Feb,Gurugram,P02,Desktop,Delta,147,28097,19,4130259
+PO00042,Feb,Jaipur,P02,Desktop,Delta,118,28097,20,3315446
+PO00043,Mar,Bhiwadi,P02,Desktop,Bharat,149,28097,3,4186453
+PO00044,Mar,Gurugram,P02,Desktop,Bharat,112,28097,5,3146864
+PO00045,Mar,Jaipur,P02,Desktop,Bharat,122,28097,9,3427834
+PO00046,Apr,Bhiwadi,P02,Desktop,Crown,108,28097,4,3034476
+PO00047,Apr,Gurugram,P02,Desktop,Alpha,127,28097,15,3568319
+PO00048,Apr,Jaipur,P02,Desktop,Delta,141,28097,8,3961677
+PO00049,May,Bhiwadi,P02,Desktop,Crown,112,28097,18,3146864
+PO00050,May,Gurugram,P02,Desktop,Delta,148,28097,7,4158356
+PO00051,May,Jaipur,P02,Desktop,Evergreen,133,28097,11,3736901
+PO00052,Jun,Bhiwadi,P02,Desktop,Bharat,117,28097,14,3287349
+PO00053,Jun,Gurugram,P02,Desktop,Delta,129,28097,14,3624513
+PO00054,Jun,Jaipur,P02,Desktop,Alpha,105,28097,20,2950185
+PO00055,Jul,Bhiwadi,P02,Desktop,Alpha,142,28097,3,3989774
+PO00056,Jul,Gurugram,P02,Desktop,Alpha,124,28097,14,3484028
+PO00057,Jul,Jaipur,P02,Desktop,Alpha,139,28097,15,3905483
+PO00058,Aug,Bhiwadi,P02,Desktop,Alpha,103,28097,16,2893991
+PO00059,Aug,Gurugram,P02,Desktop,Alpha,150,28097,3,4214550
+PO00060,Aug,Jaipur,P02,Desktop,Evergreen,105,28097,7,2950185
+PO00061,Sep,Bhiwadi,P02,Desktop,Evergreen,132,28097,20,3708804
+PO00062,Sep,Gurugram,P02,Desktop,Alpha,150,28097,17,4214550
+PO00063,Sep,Jaipur,P02,Desktop,Evergreen,136,28097,17,3821192
+PO00064,Oct,Bhiwadi,P02,Desktop,Crown,136,28097,8,3821192
+PO00065,Oct,Gurugram,P02,Desktop,Delta,106,28097,14,2978282
+PO00066,Oct,Jaipur,P02,Desktop,Crown,135,28097,15,3793095
+PO00067,Nov,Bhiwadi,P02,Desktop,Delta,106,28097,8,2978282
+PO00068,Nov,Gurugram,P02,Desktop,Evergreen,149,28097,19,4186453
+PO00069,Nov,Jaipur,P02,Desktop,Delta,146,28097,7,4102162
+PO00070,Dec,Bhiwadi,P02,Desktop,Evergreen,148,28097,8,4158356
+PO00071,Dec,Gurugram,P02,Desktop,Delta,140,28097,10,3933580
+PO00072,Dec,Jaipur,P02,Desktop,Evergreen,103,28097,12,2893991
+PO00073,Jan,Bhiwadi,P03,Monitor,Delta,149,7166,17,1067734
+PO00074,Jan,Gurugram,P03,Monitor,Delta,124,7166,7,888584
+PO00075,Jan,Jaipur,P03,Monitor,Crown,143,7166,8,1024738
+PO00076,Feb,Bhiwadi,P03,Monitor,Crown,123,7166,12,881418
+PO00077,Feb,Gurugram,P03,Monitor,Evergreen,133,7166,7,953078
+PO00078,Feb,Jaipur,P03,Monitor,Crown,121,7166,4,867086
+PO00079,Mar,Bhiwadi,P03,Monitor,Alpha,105,7166,14,752430
+PO00080,Mar,Gurugram,P03,Monitor,Alpha,132,7166,11,945912
+PO00081,Mar,Jaipur,P03,Monitor,Bharat,141,7166,20,1010406
+PO00082,Apr,Bhiwadi,P03,Monitor,Bharat,119,7166,20,852754
+PO00083,Apr,Gurugram,P03,Monitor,Bharat,117,7166,6,838422
+PO00084,Apr,Jaipur,P03,Monitor,Alpha,106,7166,7,759596
+PO00085,May,Bhiwadi,P03,Monitor,Crown,151,7166,8,1082066
+PO00086,May,Gurugram,P03,Monitor,Bharat,115,7166,14,824090
+PO00087,May,Jaipur,P03,Monitor,Bharat,143,7166,5,1024738
+PO00088,Jun,Bhiwadi,P03,Monitor,Delta,127,7166,14,910082
+PO00089,Jun,Gurugram,P03,Monitor,Bharat,129,7166,2,924414
+PO00090,Jun,Jaipur,P03,Monitor,Alpha,116,7166,5,831256
+PO00091,Jul,Bhiwadi,P03,Monitor,Delta,146,7166,10,1046236
+PO00092,Jul,Gurugram,P03,Monitor,Bharat,101,7166,17,723766
+PO00093,Jul,Jaipur,P03,Monitor,Crown,124,7166,7,888584
+PO00094,Aug,Bhiwadi,P03,Monitor,Alpha,113,7166,10,809758
+PO00095,Aug,Gurugram,P03,Monitor,Crown,148,7166,13,1060568
+PO00096,Aug,Jaipur,P03,Monitor,Bharat,114,7166,14,816924
+PO00097,Sep,Bhiwadi,P03,Monitor,Bharat,123,7166,9,881418
+PO00098,Sep,Gurugram,P03,Monitor,Alpha,117,7166,4,838422
+PO00099,Sep,Jaipur,P03,Monitor,Delta,131,7166,15,938746
+PO00100,Oct,Bhiwadi,P03,Monitor,Crown,141,7166,2,1010406
+PO00101,Oct,Gurugram,P03,Monitor,Delta,139,7166,2,996074
+PO00102,Oct,Jaipur,P03,Monitor,Delta,137,7166,10,981742
+PO00103,Nov,Bhiwadi,P03,Monitor,Crown,147,7166,10,1053402
+PO00104,Nov,Gurugram,P03,Monitor,Evergreen,122,7166,9,874252
+PO00105,Nov,Jaipur,P03,Monitor,Crown,122,7166,16,874252
+PO00106,Dec,Bhiwadi,P03,Monitor,Delta,141,7166,9,1010406
+PO00107,Dec,Gurugram,P03,Monitor,Evergreen,109,7166,4,781094
+PO00108,Dec,Jaipur,P03,Monitor,Crown,141,7166,6,1010406
+PO00109,Jan,Bhiwadi,P04,Keyboard,Crown,119,622,18,74018
+PO00110,Jan,Gurugram,P04,Keyboard,Delta,112,622,5,69664
+PO00111,Jan,Jaipur,P04,Keyboard,Crown,115,622,4,71530
+PO00112,Feb,Bhiwadi,P04,Keyboard,Crown,146,622,19,90812
+PO00113,Feb,Gurugram,P04,Keyboard,Alpha,130,622,13,80860
+PO00114,Feb,Jaipur,P04,Keyboard,Alpha,144,622,17,89568
+PO00115,Mar,Bhiwadi,P04,Keyboard,Alpha,109,622,6,67798
+PO00116,Mar,Gurugram,P04,Keyboard,Crown,137,622,2,85214
+PO00117,Mar,Jaipur,P04,Keyboard,Evergreen,154,622,15,95788
+PO00118,Apr,Bhiwadi,P04,Keyboard,Bharat,147,622,4,91434
+PO00119,Apr,Gurugram,P04,Keyboard,Delta,137,622,4,85214
+PO00120,Apr,Jaipur,P04,Keyboard,Bharat,105,622,4,65310
+PO00121,May,Bhiwadi,P04,Keyboard,Bharat,152,622,7,94544
+PO00122,May,Gurugram,P04,Keyboard,Delta,152,622,7,94544
+PO00123,May,Jaipur,P04,Keyboard,Delta,123,622,3,76506
+PO00124,Jun,Bhiwadi,P04,Keyboard,Bharat,117,622,16,72774
+PO00125,Jun,Gurugram,P04,Keyboard,Bharat,144,622,19,89568
+PO00126,Jun,Jaipur,P04,Keyboard,Evergreen,145,622,20,90190
+PO00127,Jul,Bhiwadi,P04,Keyboard,Delta,124,622,2,77128
+PO00128,Jul,Gurugram,P04,Keyboard,Bharat,131,622,12,81482
+PO00129,Jul,Jaipur,P04,Keyboard,Bharat,111,622,20,69042
+PO00130,Aug,Bhiwadi,P04,Keyboard,Crown,151,622,15,93922
+PO00131,Aug,Gurugram,P04,Keyboard,Bharat,109,622,20,67798
+PO00132,Aug,Jaipur,P04,Keyboard,Evergreen,146,622,6,90812
+PO00133,Sep,Bhiwadi,P04,Keyboard,Evergreen,114,622,3,70908
+PO00134,Sep,Gurugram,P04,Keyboard,Alpha,123,622,17,76506
+PO00135,Sep,Jaipur,P04,Keyboard,Bharat,108,622,19,67176
+PO00136,Oct,Bhiwadi,P04,Keyboard,Crown,140,622,13,87080
+PO00137,Oct,Gurugram,P04,Keyboard,Bharat,151,622,6,93922
+PO00138,Oct,Jaipur,P04,Keyboard,Evergreen,105,622,5,65310
+PO00139,Nov,Bhiwadi,P04,Keyboard,Crown,112,622,12,69664
+PO00140,Nov,Gurugram,P04,Keyboard,Delta,125,622,5,77750
+PO00141,Nov,Jaipur,P04,Keyboard,Evergreen,124,622,9,77128
+PO00142,Dec,Bhiwadi,P04,Keyboard,Alpha,110,622,3,68420
+PO00143,Dec,Gurugram,P04,Keyboard,Bharat,137,622,5,85214
+PO00144,Dec,Jaipur,P04,Keyboard,Delta,106,622,11,65932
+PO00145,Jan,Bhiwadi,P05,Mouse,Alpha,131,336,19,44016
+PO00146,Jan,Gurugram,P05,Mouse,Delta,109,336,8,36624
+PO00147,Jan,Jaipur,P05,Mouse,Delta,104,336,4,34944
+PO00148,Feb,Bhiwadi,P05,Mouse,Alpha,120,336,16,40320
+PO00149,Feb,Gurugram,P05,Mouse,Bharat,113,336,6,37968
+PO00150,Feb,Jaipur,P05,Mouse,Bharat,154,336,16,51744
+PO00151,Mar,Bhiwadi,P05,Mouse,Crown,105,336,2,35280
+PO00152,Mar,Gurugram,P05,Mouse,Delta,153,336,19,51408
+PO00153,Mar,Jaipur,P05,Mouse,Delta,114,336,16,38304
+PO00154,Apr,Bhiwadi,P05,Mouse,Evergreen,145,336,6,48720
+PO00155,Apr,Gurugram,P05,Mouse,Delta,147,336,20,49392
+PO00156,Apr,Jaipur,P05,Mouse,Evergreen,107,336,12,35952
+PO00157,May,Bhiwadi,P05,Mouse,Bharat,136,336,11,45696
+PO00158,May,Gurugram,P05,Mouse,Evergreen,105,336,4,35280
+PO00159,May,Jaipur,P05,Mouse,Bharat,150,336,4,50400
+PO00160,Jun,Bhiwadi,P05,Mouse,Delta,148,336,16,49728
+PO00161,Jun,Gurugram,P05,Mouse,Crown,141,336,7,47376
+PO00162,Jun,Jaipur,P05,Mouse,Evergreen,135,336,7,45360
+PO00163,Jul,Bhiwadi,P05,Mouse,Delta,128,336,11,43008
+PO00164,Jul,Gurugram,P05,Mouse,Alpha,149,336,3,50064
+PO00165,Jul,Jaipur,P05,Mouse,Evergreen,140,336,6,47040
+PO00166,Aug,Bhiwadi,P05,Mouse,Evergreen,144,336,19,48384
+PO00167,Aug,Gurugram,P05,Mouse,Alpha,109,336,16,36624
+PO00168,Aug,Jaipur,P05,Mouse,Bharat,123,336,10,41328
+PO00169,Sep,Bhiwadi,P05,Mouse,Delta,154,336,8,51744
+PO00170,Sep,Gurugram,P05,Mouse,Delta,137,336,12,46032
+PO00171,Sep,Jaipur,P05,Mouse,Evergreen,123,336,5,41328
+PO00172,Oct,Bhiwadi,P05,Mouse,Crown,110,336,9,36960
+PO00173,Oct,Gurugram,P05,Mouse,Alpha,109,336,16,36624
+PO00174,Oct,Jaipur,P05,Mouse,Crown,120,336,2,40320
+PO00175,Nov,Bhiwadi,P05,Mouse,Evergreen,106,336,18,35616
+PO00176,Nov,Gurugram,P05,Mouse,Evergreen,145,336,20,48720
+PO00177,Nov,Jaipur,P05,Mouse,Bharat,134,336,18,45024
+PO00178,Dec,Bhiwadi,P05,Mouse,Bharat,127,336,11,42672
+PO00179,Dec,Gurugram,P05,Mouse,Delta,130,336,2,43680
+PO00180,Dec,Jaipur,P05,Mouse,Evergreen,144,336,18,48384
+PO00181,Jan,Bhiwadi,P06,Smartphone,Delta,114,13857,2,1579698
+PO00182,Jan,Gurugram,P06,Smartphone,Crown,119,13857,4,1648983
+PO00183,Jan,Jaipur,P06,Smartphone,Alpha,97,13857,13,1344129
+PO00184,Feb,Bhiwadi,P06,Smartphone,Evergreen,121,13857,14,1676697
+PO00185,Feb,Gurugram,P06,Smartphone,Bharat,138,13857,14,1912266
+PO00186,Feb,Jaipur,P06,Smartphone,Bharat,124,13857,10,1718268
+PO00187,Mar,Bhiwadi,P06,Smartphone,Delta,102,13857,10,1413414
+PO00188,Mar,Gurugram,P06,Smartphone,Bharat,107,13857,10,1482699
+PO00189,Mar,Jaipur,P06,Smartphone,Delta,135,13857,18,1870695
+PO00190,Apr,Bhiwadi,P06,Smartphone,Delta,132,13857,17,1829124
+PO00191,Apr,Gurugram,P06,Smartphone,Alpha,98,13857,2,1357986
+PO00192,Apr,Jaipur,P06,Smartphone,Delta,105,13857,5,1454985
+PO00193,May,Bhiwadi,P06,Smartphone,Alpha,112,13857,15,1551984
+PO00194,May,Gurugram,P06,Smartphone,Crown,108,13857,7,1496556
+PO00195,May,Jaipur,P06,Smartphone,Evergreen,127,13857,20,1759839
+PO00196,Jun,Bhiwadi,P06,Smartphone,Bharat,98,13857,11,1357986
+PO00197,Jun,Gurugram,P06,Smartphone,Evergreen,125,13857,14,1732125
+PO00198,Jun,Jaipur,P06,Smartphone,Alpha,109,13857,17,1510413
+PO00199,Jul,Bhiwadi,P06,Smartphone,Bharat,108,13857,12,1496556
+PO00200,Jul,Gurugram,P06,Smartphone,Crown,137,13857,14,1898409
+PO00201,Jul,Jaipur,P06,Smartphone,Crown,108,13857,14,1496556
+PO00202,Aug,Bhiwadi,P06,Smartphone,Crown,120,13857,15,1662840
+PO00203,Aug,Gurugram,P06,Smartphone,Alpha,124,13857,8,1718268
+PO00204,Aug,Jaipur,P06,Smartphone,Alpha,124,13857,4,1718268
+PO00205,Sep,Bhiwadi,P06,Smartphone,Alpha,120,13857,20,1662840
+PO00206,Sep,Gurugram,P06,Smartphone,Crown,133,13857,4,1842981
+PO00207,Sep,Jaipur,P06,Smartphone,Evergreen,114,13857,4,1579698
+PO00208,Oct,Bhiwadi,P06,Smartphone,Alpha,112,13857,9,1551984
+PO00209,Oct,Gurugram,P06,Smartphone,Bharat,94,13857,11,1302558
+PO00210,Oct,Jaipur,P06,Smartphone,Crown,96,13857,6,1330272
+PO00211,Nov,Bhiwadi,P06,Smartphone,Bharat,136,13857,7,1884552
+PO00212,Nov,Gurugram,P06,Smartphone,Bharat,95,13857,13,1316415
+PO00213,Nov,Jaipur,P06,Smartphone,Alpha,134,13857,6,1856838
+PO00214,Dec,Bhiwadi,P06,Smartphone,Bharat,100,13857,11,1385700
+PO00215,Dec,Gurugram,P06,Smartphone,Evergreen,118,13857,18,1635126
+PO00216,Dec,Jaipur,P06,Smartphone,Delta,115,13857,15,1593555
+PO00217,Jan,Bhiwadi,P07,Tablet,Bharat,109,17156,5,1870004
+PO00218,Jan,Gurugram,P07,Tablet,Evergreen,151,17156,15,2590556
+PO00219,Jan,Jaipur,P07,Tablet,Bharat,147,17156,3,2521932
+PO00220,Feb,Bhiwadi,P07,Tablet,Alpha,148,17156,3,2539088
+PO00221,Feb,Gurugram,P07,Tablet,Delta,128,17156,12,2195968
+PO00222,Feb,Jaipur,P07,Tablet,Alpha,128,17156,13,2195968
+PO00223,Mar,Bhiwadi,P07,Tablet,Evergreen,115,17156,6,1972940
+PO00224,Mar,Gurugram,P07,Tablet,Alpha,138,17156,10,2367528
+PO00225,Mar,Jaipur,P07,Tablet,Evergreen,110,17156,5,1887160
+PO00226,Apr,Bhiwadi,P07,Tablet,Evergreen,139,17156,2,2384684
+PO00227,Apr,Gurugram,P07,Tablet,Alpha,125,17156,8,2144500
+PO00228,Apr,Jaipur,P07,Tablet,Alpha,118,17156,7,2024408
+PO00229,May,Bhiwadi,P07,Tablet,Alpha,155,17156,7,2659180
+PO00230,May,Gurugram,P07,Tablet,Evergreen,120,17156,9,2058720
+PO00231,May,Jaipur,P07,Tablet,Crown,131,17156,8,2247436
+PO00232,Jun,Bhiwadi,P07,Tablet,Crown,142,17156,6,2436152
+PO00233,Jun,Gurugram,P07,Tablet,Alpha,112,17156,10,1921472
+PO00234,Jun,Jaipur,P07,Tablet,Alpha,134,17156,2,2298904
+PO00235,Jul,Bhiwadi,P07,Tablet,Bharat,142,17156,2,2436152
+PO00236,Jul,Gurugram,P07,Tablet,Alpha,136,17156,10,2333216
+PO00237,Jul,Jaipur,P07,Tablet,Evergreen,109,17156,19,1870004
+PO00238,Aug,Bhiwadi,P07,Tablet,Bharat,105,17156,6,1801380
+PO00239,Aug,Gurugram,P07,Tablet,Evergreen,123,17156,12,2110188
+PO00240,Aug,Jaipur,P07,Tablet,Crown,145,17156,5,2487620
+PO00241,Sep,Bhiwadi,P07,Tablet,Delta,123,17156,4,2110188
+PO00242,Sep,Gurugram,P07,Tablet,Bharat,137,17156,3,2350372
+PO00243,Sep,Jaipur,P07,Tablet,Delta,114,17156,2,1955784
+PO00244,Oct,Bhiwadi,P07,Tablet,Alpha,130,17156,16,2230280
+PO00245,Oct,Gurugram,P07,Tablet,Alpha,115,17156,18,1972940
+PO00246,Oct,Jaipur,P07,Tablet,Alpha,129,17156,7,2213124
+PO00247,Nov,Bhiwadi,P07,Tablet,Alpha,104,17156,20,1784224
+PO00248,Nov,Gurugram,P07,Tablet,Bharat,116,17156,14,1990096
+PO00249,Nov,Jaipur,P07,Tablet,Evergreen,143,17156,15,2453308
+PO00250,Dec,Bhiwadi,P07,Tablet,Delta,155,17156,19,2659180
+PO00251,Dec,Gurugram,P07,Tablet,Alpha,115,17156,13,1972940
+PO00252,Dec,Jaipur,P07,Tablet,Bharat,128,17156,11,2195968
+PO00253,Jan,Bhiwadi,P08,Smartwatch,Delta,120,3126,10,375120
+PO00254,Jan,Gurugram,P08,Smartwatch,Crown,115,3126,6,359490
+PO00255,Jan,Jaipur,P08,Smartwatch,Crown,126,3126,10,393876
+PO00256,Feb,Bhiwadi,P08,Smartwatch,Alpha,107,3126,15,334482
+PO00257,Feb,Gurugram,P08,Smartwatch,Evergreen,136,3126,4,425136
+PO00258,Feb,Jaipur,P08,Smartwatch,Alpha,103,3126,4,321978
+PO00259,Mar,Bhiwadi,P08,Smartwatch,Delta,102,3126,12,318852
+PO00260,Mar,Gurugram,P08,Smartwatch,Bharat,137,3126,5,428262
+PO00261,Mar,Jaipur,P08,Smartwatch,Evergreen,106,3126,16,331356
+PO00262,Apr,Bhiwadi,P08,Smartwatch,Alpha,116,3126,15,362616
+PO00263,Apr,Gurugram,P08,Smartwatch,Alpha,130,3126,17,406380
+PO00264,Apr,Jaipur,P08,Smartwatch,Alpha,100,3126,9,312600
+PO00265,May,Bhiwadi,P08,Smartwatch,Bharat,135,3126,19,422010
+PO00266,May,Gurugram,P08,Smartwatch,Bharat,127,3126,18,397002
+PO00267,May,Jaipur,P08,Smartwatch,Alpha,119,3126,17,371994
+PO00268,Jun,Bhiwadi,P08,Smartwatch,Bharat,106,3126,13,331356
+PO00269,Jun,Gurugram,P08,Smartwatch,Delta,100,3126,19,312600
+PO00270,Jun,Jaipur,P08,Smartwatch,Evergreen,128,3126,9,400128
+PO00271,Jul,Bhiwadi,P08,Smartwatch,Crown,117,3126,14,365742
+PO00272,Jul,Gurugram,P08,Smartwatch,Delta,109,3126,16,340734
+PO00273,Jul,Jaipur,P08,Smartwatch,Alpha,95,3126,18,296970
+PO00274,Aug,Bhiwadi,P08,Smartwatch,Alpha,113,3126,11,353238
+PO00275,Aug,Gurugram,P08,Smartwatch,Evergreen,131,3126,10,409506
+PO00276,Aug,Jaipur,P08,Smartwatch,Bharat,98,3126,13,306348
+PO00277,Sep,Bhiwadi,P08,Smartwatch,Delta,138,3126,9,431388
+PO00278,Sep,Gurugram,P08,Smartwatch,Bharat,121,3126,15,378246
+PO00279,Sep,Jaipur,P08,Smartwatch,Bharat,113,3126,13,353238
+PO00280,Oct,Bhiwadi,P08,Smartwatch,Crown,120,3126,19,375120
+PO00281,Oct,Gurugram,P08,Smartwatch,Bharat,133,3126,12,415758
+PO00282,Oct,Jaipur,P08,Smartwatch,Evergreen,95,3126,16,296970
+PO00283,Nov,Bhiwadi,P08,Smartwatch,Evergreen,131,3126,3,409506
+PO00284,Nov,Gurugram,P08,Smartwatch,Alpha,133,3126,18,415758
+PO00285,Nov,Jaipur,P08,Smartwatch,Alpha,113,3126,8,353238
+PO00286,Dec,Bhiwadi,P08,Smartwatch,Alpha,95,3126,7,296970
+PO00287,Dec,Gurugram,P08,Smartwatch,Evergreen,125,3126,2,390750
+PO00288,Dec,Jaipur,P08,Smartwatch,Delta,129,3126,14,403254
+PO00289,Jan,Bhiwadi,P09,Power Bank,Crown,151,937,14,141487
+PO00290,Jan,Gurugram,P09,Power Bank,Crown,130,937,7,121810
+PO00291,Jan,Jaipur,P09,Power Bank,Alpha,143,937,17,133991
+PO00292,Feb,Bhiwadi,P09,Power Bank,Delta,105,937,13,98385
+PO00293,Feb,Gurugram,P09,Power Bank,Crown,138,937,9,129306
+PO00294,Feb,Jaipur,P09,Power Bank,Alpha,136,937,7,127432
+PO00295,Mar,Bhiwadi,P09,Power Bank,Alpha,121,937,19,113377
+PO00296,Mar,Gurugram,P09,Power Bank,Crown,104,937,14,97448
+PO00297,Mar,Jaipur,P09,Power Bank,Crown,114,937,13,106818
+PO00298,Apr,Bhiwadi,P09,Power Bank,Alpha,124,937,3,116188
+PO00299,Apr,Gurugram,P09,Power Bank,Bharat,146,937,4,136802
+PO00300,Apr,Jaipur,P09,Power Bank,Evergreen,120,937,19,112440
+PO00301,May,Bhiwadi,P09,Power Bank,Bharat,109,937,15,102133
+PO00302,May,Gurugram,P09,Power Bank,Alpha,136,937,8,127432
+PO00303,May,Jaipur,P09,Power Bank,Crown,117,937,14,109629
+PO00304,Jun,Bhiwadi,P09,Power Bank,Crown,120,937,2,112440
+PO00305,Jun,Gurugram,P09,Power Bank,Bharat,105,937,6,98385
+PO00306,Jun,Jaipur,P09,Power Bank,Evergreen,147,937,14,137739
+PO00307,Jul,Bhiwadi,P09,Power Bank,Crown,113,937,3,105881
+PO00308,Jul,Gurugram,P09,Power Bank,Crown,124,937,6,116188
+PO00309,Jul,Jaipur,P09,Power Bank,Crown,134,937,16,125558
+PO00310,Aug,Bhiwadi,P09,Power Bank,Alpha,145,937,19,135865
+PO00311,Aug,Gurugram,P09,Power Bank,Alpha,105,937,2,98385
+PO00312,Aug,Jaipur,P09,Power Bank,Delta,122,937,10,114314
+PO00313,Sep,Bhiwadi,P09,Power Bank,Evergreen,144,937,11,134928
+PO00314,Sep,Gurugram,P09,Power Bank,Crown,106,937,5,99322
+PO00315,Sep,Jaipur,P09,Power Bank,Evergreen,109,937,17,102133
+PO00316,Oct,Bhiwadi,P09,Power Bank,Crown,148,937,20,138676
+PO00317,Oct,Gurugram,P09,Power Bank,Delta,112,937,9,104944
+PO00318,Oct,Jaipur,P09,Power Bank,Crown,121,937,19,113377
+PO00319,Nov,Bhiwadi,P09,Power Bank,Alpha,121,937,4,113377
+PO00320,Nov,Gurugram,P09,Power Bank,Evergreen,119,937,12,111503
+PO00321,Nov,Jaipur,P09,Power Bank,Delta,115,937,9,107755
+PO00322,Dec,Bhiwadi,P09,Power Bank,Evergreen,148,937,2,138676
+PO00323,Dec,Gurugram,P09,Power Bank,Crown,115,937,9,107755
+PO00324,Dec,Jaipur,P09,Power Bank,Delta,121,937,3,113377
+PO00325,Jan,Bhiwadi,P10,Earbuds,Evergreen,134,1497,4,200598
+PO00326,Jan,Gurugram,P10,Earbuds,Alpha,127,1497,13,190119
+PO00327,Jan,Jaipur,P10,Earbuds,Bharat,123,1497,18,184131
+PO00328,Feb,Bhiwadi,P10,Earbuds,Delta,126,1497,9,188622
+PO00329,Feb,Gurugram,P10,Earbuds,Crown,145,1497,11,217065
+PO00330,Feb,Jaipur,P10,Earbuds,Evergreen,138,1497,9,206586
+PO00331,Mar,Bhiwadi,P10,Earbuds,Bharat,107,1497,6,160179
+PO00332,Mar,Gurugram,P10,Earbuds,Alpha,109,1497,20,163173
+PO00333,Mar,Jaipur,P10,Earbuds,Crown,119,1497,10,178143
+PO00334,Apr,Bhiwadi,P10,Earbuds,Evergreen,99,1497,4,148203
+PO00335,Apr,Gurugram,P10,Earbuds,Bharat,114,1497,11,170658
+PO00336,Apr,Jaipur,P10,Earbuds,Delta,113,1497,12,169161
+PO00337,May,Bhiwadi,P10,Earbuds,Bharat,119,1497,8,178143
+PO00338,May,Gurugram,P10,Earbuds,Evergreen,121,1497,6,181137
+PO00339,May,Jaipur,P10,Earbuds,Crown,138,1497,10,206586
+PO00340,Jun,Bhiwadi,P10,Earbuds,Delta,113,1497,13,169161
+PO00341,Jun,Gurugram,P10,Earbuds,Evergreen,113,1497,12,169161
+PO00342,Jun,Jaipur,P10,Earbuds,Evergreen,134,1497,3,200598
+PO00343,Jul,Bhiwadi,P10,Earbuds,Evergreen,103,1497,5,154191
+PO00344,Jul,Gurugram,P10,Earbuds,Crown,141,1497,11,211077
+PO00345,Jul,Jaipur,P10,Earbuds,Alpha,116,1497,19,173652
+PO00346,Aug,Bhiwadi,P10,Earbuds,Crown,137,1497,15,205089
+PO00347,Aug,Gurugram,P10,Earbuds,Crown,144,1497,3,215568
+PO00348,Aug,Jaipur,P10,Earbuds,Crown,124,1497,20,185628
+PO00349,Sep,Bhiwadi,P10,Earbuds,Delta,144,1497,18,215568
+PO00350,Sep,Gurugram,P10,Earbuds,Bharat,133,1497,8,199101
+PO00351,Sep,Jaipur,P10,Earbuds,Alpha,100,1497,17,149700
+PO00352,Oct,Bhiwadi,P10,Earbuds,Alpha,122,1497,7,182634
+PO00353,Oct,Gurugram,P10,Earbuds,Crown,129,1497,3,193113
+PO00354,Oct,Jaipur,P10,Earbuds,Alpha,146,1497,19,218562
+PO00355,Nov,Bhiwadi,P10,Earbuds,Delta,104,1497,4,155688
+PO00356,Nov,Gurugram,P10,Earbuds,Delta,121,1497,8,181137
+PO00357,Nov,Jaipur,P10,Earbuds,Bharat,127,1497,10,190119
+PO00358,Dec,Bhiwadi,P10,Earbuds,Crown,130,1497,11,194610
+PO00359,Dec,Gurugram,P10,Earbuds,Crown,124,1497,2,185628
+PO00360,Dec,Jaipur,P10,Earbuds,Crown,138,1497,14,206586
+PO00361,Jan,Bhiwadi,P11,Printer,Crown,135,8645,5,1167075
+PO00362,Jan,Gurugram,P11,Printer,Delta,151,8645,13,1305395
+PO00363,Jan,Jaipur,P11,Printer,Crown,112,8645,12,968240
+PO00364,Feb,Bhiwadi,P11,Printer,Delta,145,8645,19,1253525
+PO00365,Feb,Gurugram,P11,Printer,Bharat,144,8645,3,1244880
+PO00366,Feb,Jaipur,P11,Printer,Alpha,138,8645,19,1193010
+PO00367,Mar,Bhiwadi,P11,Printer,Crown,137,8645,16,1184365
+PO00368,Mar,Gurugram,P11,Printer,Evergreen,151,8645,16,1305395
+PO00369,Mar,Jaipur,P11,Printer,Alpha,117,8645,5,1011465
+PO00370,Apr,Bhiwadi,P11,Printer,Crown,124,8645,3,1071980
+PO00371,Apr,Gurugram,P11,Printer,Bharat,137,8645,7,1184365
+PO00372,Apr,Jaipur,P11,Printer,Evergreen,134,8645,2,1158430
+PO00373,May,Bhiwadi,P11,Printer,Delta,140,8645,5,1210300
+PO00374,May,Gurugram,P11,Printer,Delta,153,8645,5,1322685
+PO00375,May,Jaipur,P11,Printer,Crown,107,8645,14,925015
+PO00376,Jun,Bhiwadi,P11,Printer,Alpha,153,8645,12,1322685
+PO00377,Jun,Gurugram,P11,Printer,Alpha,125,8645,20,1080625
+PO00378,Jun,Jaipur,P11,Printer,Alpha,138,8645,11,1193010
+PO00379,Jul,Bhiwadi,P11,Printer,Alpha,145,8645,6,1253525
+PO00380,Jul,Gurugram,P11,Printer,Evergreen,121,8645,16,1046045
+PO00381,Jul,Jaipur,P11,Printer,Evergreen,126,8645,12,1089270
+PO00382,Aug,Bhiwadi,P11,Printer,Delta,120,8645,19,1037400
+PO00383,Aug,Gurugram,P11,Printer,Bharat,136,8645,17,1175720
+PO00384,Aug,Jaipur,P11,Printer,Alpha,136,8645,3,1175720
+PO00385,Sep,Bhiwadi,P11,Printer,Bharat,128,8645,7,1106560
+PO00386,Sep,Gurugram,P11,Printer,Delta,124,8645,11,1071980
+PO00387,Sep,Jaipur,P11,Printer,Alpha,149,8645,8,1288105
+PO00388,Oct,Bhiwadi,P11,Printer,Bharat,117,8645,19,1011465
+PO00389,Oct,Gurugram,P11,Printer,Alpha,108,8645,5,933660
+PO00390,Oct,Jaipur,P11,Printer,Alpha,124,8645,19,1071980
+PO00391,Nov,Bhiwadi,P11,Printer,Delta,106,8645,5,916370
+PO00392,Nov,Gurugram,P11,Printer,Bharat,152,8645,3,1314040
+PO00393,Nov,Jaipur,P11,Printer,Delta,118,8645,17,1020110
+PO00394,Dec,Bhiwadi,P11,Printer,Evergreen,156,8645,14,1348620
+PO00395,Dec,Gurugram,P11,Printer,Bharat,153,8645,8,1322685
+PO00396,Dec,Jaipur,P11,Printer,Evergreen,131,8645,12,1132495
+PO00397,Jan,Bhiwadi,P12,Scanner,Delta,98,5734,12,561932
+PO00398,Jan,Gurugram,P12,Scanner,Crown,105,5734,20,602070
+PO00399,Jan,Jaipur,P12,Scanner,Bharat,106,5734,7,607804
+PO00400,Feb,Bhiwadi,P12,Scanner,Evergreen,96,5734,8,550464
+PO00401,Feb,Gurugram,P12,Scanner,Crown,99,5734,3,567666
+PO00402,Feb,Jaipur,P12,Scanner,Evergreen,138,5734,9,791292
+PO00403,Mar,Bhiwadi,P12,Scanner,Crown,133,5734,20,762622
+PO00404,Mar,Gurugram,P12,Scanner,Evergreen,107,5734,13,613538
+PO00405,Mar,Jaipur,P12,Scanner,Bharat,101,5734,17,579134
+PO00406,Apr,Bhiwadi,P12,Scanner,Bharat,99,5734,8,567666
+PO00407,Apr,Gurugram,P12,Scanner,Delta,126,5734,6,722484
+PO00408,Apr,Jaipur,P12,Scanner,Evergreen,117,5734,17,670878
+PO00409,May,Bhiwadi,P12,Scanner,Evergreen,133,5734,4,762622
+PO00410,May,Gurugram,P12,Scanner,Crown,103,5734,17,590602
+PO00411,May,Jaipur,P12,Scanner,Alpha,123,5734,3,705282
+PO00412,Jun,Bhiwadi,P12,Scanner,Evergreen,114,5734,9,653676
+PO00413,Jun,Gurugram,P12,Scanner,Delta,125,5734,10,716750
+PO00414,Jun,Jaipur,P12,Scanner,Alpha,129,5734,7,739686
+PO00415,Jul,Bhiwadi,P12,Scanner,Crown,122,5734,13,699548
+PO00416,Jul,Gurugram,P12,Scanner,Evergreen,101,5734,10,579134
+PO00417,Jul,Jaipur,P12,Scanner,Evergreen,132,5734,2,756888
+PO00418,Aug,Bhiwadi,P12,Scanner,Evergreen,99,5734,16,567666
+PO00419,Aug,Gurugram,P12,Scanner,Bharat,140,5734,10,802760
+PO00420,Aug,Jaipur,P12,Scanner,Delta,142,5734,12,814228
+PO00421,Sep,Bhiwadi,P12,Scanner,Evergreen,126,5734,15,722484
+PO00422,Sep,Gurugram,P12,Scanner,Bharat,119,5734,9,682346
+PO00423,Sep,Jaipur,P12,Scanner,Evergreen,142,5734,6,814228
+PO00424,Oct,Bhiwadi,P12,Scanner,Crown,110,5734,7,630740
+PO00425,Oct,Gurugram,P12,Scanner,Bharat,128,5734,8,733952
+PO00426,Oct,Jaipur,P12,Scanner,Crown,120,5734,20,688080
+PO00427,Nov,Bhiwadi,P12,Scanner,Crown,110,5734,4,630740
+PO00428,Nov,Gurugram,P12,Scanner,Delta,107,5734,7,613538
+PO00429,Nov,Jaipur,P12,Scanner,Alpha,111,5734,10,636474
+PO00430,Dec,Bhiwadi,P12,Scanner,Evergreen,100,5734,3,573400
+PO00431,Dec,Gurugram,P12,Scanner,Crown,103,5734,8,590602
+PO00432,Dec,Jaipur,P12,Scanner,Delta,108,5734,18,619272
+PO00433,Jan,Bhiwadi,P13,Projector,Alpha,117,25288,6,2958696
+PO00434,Jan,Gurugram,P13,Projector,Delta,150,25288,17,3793200
+PO00435,Jan,Jaipur,P13,Projector,Bharat,139,25288,11,3515032
+PO00436,Feb,Bhiwadi,P13,Projector,Crown,143,25288,3,3616184
+PO00437,Feb,Gurugram,P13,Projector,Delta,132,25288,10,3338016
+PO00438,Feb,Jaipur,P13,Projector,Crown,109,25288,18,2756392
+PO00439,Mar,Bhiwadi,P13,Projector,Crown,154,25288,8,3894352
+PO00440,Mar,Gurugram,P13,Projector,Crown,131,25288,5,3312728
+PO00441,Mar,Jaipur,P13,Projector,Bharat,116,25288,14,2933408
+PO00442,Apr,Bhiwadi,P13,Projector,Delta,121,25288,8,3059848
+PO00443,Apr,Gurugram,P13,Projector,Crown,116,25288,4,2933408
+PO00444,Apr,Jaipur,P13,Projector,Evergreen,139,25288,5,3515032
+PO00445,May,Bhiwadi,P13,Projector,Delta,124,25288,20,3135712
+PO00446,May,Gurugram,P13,Projector,Bharat,150,25288,7,3793200
+PO00447,May,Jaipur,P13,Projector,Delta,153,25288,15,3869064
+PO00448,Jun,Bhiwadi,P13,Projector,Crown,142,25288,6,3590896
+PO00449,Jun,Gurugram,P13,Projector,Evergreen,150,25288,19,3793200
+PO00450,Jun,Jaipur,P13,Projector,Bharat,120,25288,20,3034560
+PO00451,Jul,Bhiwadi,P13,Projector,Alpha,120,25288,14,3034560
+PO00452,Jul,Gurugram,P13,Projector,Delta,111,25288,11,2806968
+PO00453,Jul,Jaipur,P13,Projector,Evergreen,153,25288,18,3869064
+PO00454,Aug,Bhiwadi,P13,Projector,Crown,133,25288,20,3363304
+PO00455,Aug,Gurugram,P13,Projector,Bharat,113,25288,4,2857544
+PO00456,Aug,Jaipur,P13,Projector,Crown,133,25288,7,3363304
+PO00457,Sep,Bhiwadi,P13,Projector,Crown,151,25288,14,3818488
+PO00458,Sep,Gurugram,P13,Projector,Crown,109,25288,8,2756392
+PO00459,Sep,Jaipur,P13,Projector,Bharat,135,25288,3,3413880
+PO00460,Oct,Bhiwadi,P13,Projector,Crown,144,25288,14,3641472
+PO00461,Oct,Gurugram,P13,Projector,Crown,117,25288,10,2958696
+PO00462,Oct,Jaipur,P13,Projector,Crown,109,25288,4,2756392
+PO00463,Nov,Bhiwadi,P13,Projector,Crown,125,25288,6,3161000
+PO00464,Nov,Gurugram,P13,Projector,Delta,154,25288,16,3894352
+PO00465,Nov,Jaipur,P13,Projector,Bharat,144,25288,8,3641472
+PO00466,Dec,Bhiwadi,P13,Projector,Bharat,116,25288,3,2933408
+PO00467,Dec,Gurugram,P13,Projector,Evergreen,106,25288,8,2680528
+PO00468,Dec,Jaipur,P13,Projector,Crown,135,25288,17,3413880
+PO00469,Jan,Bhiwadi,P14,Shredder,Crown,99,3642,4,360558
+PO00470,Jan,Gurugram,P14,Shredder,Crown,128,3642,14,466176
+PO00471,Jan,Jaipur,P14,Shredder,Crown,100,3642,17,364200
+PO00472,Feb,Bhiwadi,P14,Shredder,Crown,132,3642,7,480744
+PO00473,Feb,Gurugram,P14,Shredder,Bharat,140,3642,17,509880
+PO00474,Feb,Jaipur,P14,Shredder,Crown,137,3642,19,498954
+PO00475,Mar,Bhiwadi,P14,Shredder,Evergreen,125,3642,14,455250
+PO00476,Mar,Gurugram,P14,Shredder,Crown,135,3642,19,491670
+PO00477,Mar,Jaipur,P14,Shredder,Crown,126,3642,4,458892
+PO00478,Apr,Bhiwadi,P14,Shredder,Bharat,128,3642,17,466176
+PO00479,Apr,Gurugram,P14,Shredder,Crown,126,3642,2,458892
+PO00480,Apr,Jaipur,P14,Shredder,Alpha,94,3642,17,342348
+PO00481,May,Bhiwadi,P14,Shredder,Crown,97,3642,5,353274
+PO00482,May,Gurugram,P14,Shredder,Delta,104,3642,4,378768
+PO00483,May,Jaipur,P14,Shredder,Alpha,109,3642,10,396978
+PO00484,Jun,Bhiwadi,P14,Shredder,Crown,120,3642,17,437040
+PO00485,Jun,Gurugram,P14,Shredder,Delta,113,3642,11,411546
+PO00486,Jun,Jaipur,P14,Shredder,Crown,101,3642,18,367842
+PO00487,Jul,Bhiwadi,P14,Shredder,Alpha,95,3642,15,345990
+PO00488,Jul,Gurugram,P14,Shredder,Delta,122,3642,14,444324
+PO00489,Jul,Jaipur,P14,Shredder,Bharat,123,3642,9,447966
+PO00490,Aug,Bhiwadi,P14,Shredder,Bharat,102,3642,5,371484
+PO00491,Aug,Gurugram,P14,Shredder,Alpha,112,3642,11,407904
+PO00492,Aug,Jaipur,P14,Shredder,Evergreen,100,3642,8,364200
+PO00493,Sep,Bhiwadi,P14,Shredder,Delta,116,3642,19,422472
+PO00494,Sep,Gurugram,P14,Shredder,Crown,117,3642,12,426114
+PO00495,Sep,Jaipur,P14,Shredder,Bharat,105,3642,15,382410
+PO00496,Oct,Bhiwadi,P14,Shredder,Crown,116,3642,10,422472
+PO00497,Oct,Gurugram,P14,Shredder,Alpha,129,3642,10,469818
+PO00498,Oct,Jaipur,P14,Shredder,Evergreen,94,3642,2,342348
+PO00499,Nov,Bhiwadi,P14,Shredder,Delta,117,3642,9,426114
+PO00500,Nov,Gurugram,P14,Shredder,Alpha,113,3642,12,411546
+PO00501,Nov,Jaipur,P14,Shredder,Evergreen,94,3642,13,342348
+PO00502,Dec,Bhiwadi,P14,Shredder,Evergreen,118,3642,10,429756
+PO00503,Dec,Gurugram,P14,Shredder,Bharat,101,3642,5,367842
+PO00504,Dec,Jaipur,P14,Shredder,Bharat,128,3642,14,466176
+PO00505,Jan,Bhiwadi,P15,UPS,Bharat,133,3424,9,455392
+PO00506,Jan,Gurugram,P15,UPS,Crown,128,3424,6,438272
+PO00507,Jan,Jaipur,P15,UPS,Evergreen,123,3424,11,421152
+PO00508,Feb,Bhiwadi,P15,UPS,Alpha,124,3424,9,424576
+PO00509,Feb,Gurugram,P15,UPS,Crown,116,3424,7,397184
+PO00510,Feb,Jaipur,P15,UPS,Evergreen,137,3424,20,469088
+PO00511,Mar,Bhiwadi,P15,UPS,Evergreen,105,3424,5,359520
+PO00512,Mar,Gurugram,P15,UPS,Alpha,132,3424,6,451968
+PO00513,Mar,Jaipur,P15,UPS,Bharat,113,3424,18,386912
+PO00514,Apr,Bhiwadi,P15,UPS,Bharat,125,3424,12,428000
+PO00515,Apr,Gurugram,P15,UPS,Delta,131,3424,5,448544
+PO00516,Apr,Jaipur,P15,UPS,Evergreen,118,3424,14,404032
+PO00517,May,Bhiwadi,P15,UPS,Bharat,114,3424,7,390336
+PO00518,May,Gurugram,P15,UPS,Crown,116,3424,16,397184
+PO00519,May,Jaipur,P15,UPS,Crown,146,3424,4,499904
+PO00520,Jun,Bhiwadi,P15,UPS,Bharat,123,3424,17,421152
+PO00521,Jun,Gurugram,P15,UPS,Alpha,118,3424,6,404032
+PO00522,Jun,Jaipur,P15,UPS,Bharat,134,3424,19,458816
+PO00523,Jul,Bhiwadi,P15,UPS,Alpha,122,3424,3,417728
+PO00524,Jul,Gurugram,P15,UPS,Alpha,103,3424,19,352672
+PO00525,Jul,Jaipur,P15,UPS,Bharat,147,3424,15,503328
+PO00526,Aug,Bhiwadi,P15,UPS,Evergreen,133,3424,14,455392
+PO00527,Aug,Gurugram,P15,UPS,Alpha,105,3424,7,359520
+PO00528,Aug,Jaipur,P15,UPS,Bharat,152,3424,4,520448
+PO00529,Sep,Bhiwadi,P15,UPS,Alpha,138,3424,16,472512
+PO00530,Sep,Gurugram,P15,UPS,Alpha,129,3424,6,441696
+PO00531,Sep,Jaipur,P15,UPS,Evergreen,106,3424,14,362944
+PO00532,Oct,Bhiwadi,P15,UPS,Delta,138,3424,4,472512
+PO00533,Oct,Gurugram,P15,UPS,Crown,129,3424,8,441696
+PO00534,Oct,Jaipur,P15,UPS,Evergreen,116,3424,19,397184
+PO00535,Nov,Bhiwadi,P15,UPS,Crown,133,3424,17,455392
+PO00536,Nov,Gurugram,P15,UPS,Crown,114,3424,8,390336
+PO00537,Nov,Jaipur,P15,UPS,Evergreen,110,3424,11,376640
+PO00538,Dec,Bhiwadi,P15,UPS,Alpha,151,3424,9,517024
+PO00539,Dec,Gurugram,P15,UPS,Bharat,126,3424,9,431424
+PO00540,Dec,Jaipur,P15,UPS,Delta,137,3424,10,469088
+PO00541,Jan,Bhiwadi,P16,Router,Crown,115,1870,6,215050
+PO00542,Jan,Gurugram,P16,Router,Delta,117,1870,12,218790
+PO00543,Jan,Jaipur,P16,Router,Evergreen,127,1870,15,237490
+PO00544,Feb,Bhiwadi,P16,Router,Evergreen,96,1870,14,179520
+PO00545,Feb,Gurugram,P16,Router,Delta,115,1870,19,215050
+PO00546,Feb,Jaipur,P16,Router,Delta,110,1870,13,205700
+PO00547,Mar,Bhiwadi,P16,Router,Alpha,101,1870,13,188870
+PO00548,Mar,Gurugram,P16,Router,Bharat,97,1870,20,181390
+PO00549,Mar,Jaipur,P16,Router,Bharat,129,1870,20,241230
+PO00550,Apr,Bhiwadi,P16,Router,Delta,118,1870,6,220660
+PO00551,Apr,Gurugram,P16,Router,Alpha,106,1870,6,198220
+PO00552,Apr,Jaipur,P16,Router,Bharat,116,1870,10,216920
+PO00553,May,Bhiwadi,P16,Router,Evergreen,132,1870,11,246840
+PO00554,May,Gurugram,P16,Router,Evergreen,138,1870,16,258060
+PO00555,May,Jaipur,P16,Router,Crown,142,1870,3,265540
+PO00556,Jun,Bhiwadi,P16,Router,Delta,109,1870,14,203830
+PO00557,Jun,Gurugram,P16,Router,Delta,142,1870,14,265540
+PO00558,Jun,Jaipur,P16,Router,Bharat,112,1870,3,209440
+PO00559,Jul,Bhiwadi,P16,Router,Bharat,103,1870,4,192610
+PO00560,Jul,Gurugram,P16,Router,Delta,115,1870,8,215050
+PO00561,Jul,Jaipur,P16,Router,Delta,120,1870,11,224400
+PO00562,Aug,Bhiwadi,P16,Router,Bharat,130,1870,17,243100
+PO00563,Aug,Gurugram,P16,Router,Alpha,124,1870,17,231880
+PO00564,Aug,Jaipur,P16,Router,Evergreen,141,1870,10,263670
+PO00565,Sep,Bhiwadi,P16,Router,Bharat,138,1870,6,258060
+PO00566,Sep,Gurugram,P16,Router,Evergreen,138,1870,16,258060
+PO00567,Sep,Jaipur,P16,Router,Delta,114,1870,13,213180
+PO00568,Oct,Bhiwadi,P16,Router,Bharat,121,1870,10,226270
+PO00569,Oct,Gurugram,P16,Router,Delta,130,1870,17,243100
+PO00570,Oct,Jaipur,P16,Router,Evergreen,97,1870,6,181390
+PO00571,Nov,Bhiwadi,P16,Router,Bharat,134,1870,13,250580
+PO00572,Nov,Gurugram,P16,Router,Bharat,130,1870,12,243100
+PO00573,Nov,Jaipur,P16,Router,Delta,137,1870,7,256190
+PO00574,Dec,Bhiwadi,P16,Router,Alpha,128,1870,13,239360
+PO00575,Dec,Gurugram,P16,Router,Delta,110,1870,8,205700
+PO00576,Dec,Jaipur,P16,Router,Crown,116,1870,4,216920
+PO00577,Jan,Bhiwadi,P17,Switch,Evergreen,153,4114,14,629442
+PO00578,Jan,Gurugram,P17,Switch,Crown,125,4114,16,514250
+PO00579,Jan,Jaipur,P17,Switch,Bharat,144,4114,10,592416
+PO00580,Feb,Bhiwadi,P17,Switch,Crown,123,4114,20,506022
+PO00581,Feb,Gurugram,P17,Switch,Evergreen,126,4114,11,518364
+PO00582,Feb,Jaipur,P17,Switch,Crown,143,4114,19,588302
+PO00583,Mar,Bhiwadi,P17,Switch,Bharat,143,4114,6,588302
+PO00584,Mar,Gurugram,P17,Switch,Delta,107,4114,10,440198
+PO00585,Mar,Jaipur,P17,Switch,Alpha,118,4114,13,485452
+PO00586,Apr,Bhiwadi,P17,Switch,Alpha,144,4114,12,592416
+PO00587,Apr,Gurugram,P17,Switch,Crown,105,4114,16,431970
+PO00588,Apr,Jaipur,P17,Switch,Crown,121,4114,4,497794
+PO00589,May,Bhiwadi,P17,Switch,Bharat,135,4114,19,555390
+PO00590,May,Gurugram,P17,Switch,Delta,153,4114,11,629442
+PO00591,May,Jaipur,P17,Switch,Delta,121,4114,15,497794
+PO00592,Jun,Bhiwadi,P17,Switch,Crown,124,4114,2,510136
+PO00593,Jun,Gurugram,P17,Switch,Delta,128,4114,14,526592
+PO00594,Jun,Jaipur,P17,Switch,Crown,108,4114,16,444312
+PO00595,Jul,Bhiwadi,P17,Switch,Evergreen,148,4114,5,608872
+PO00596,Jul,Gurugram,P17,Switch,Bharat,145,4114,13,596530
+PO00597,Jul,Jaipur,P17,Switch,Delta,125,4114,11,514250
+PO00598,Aug,Bhiwadi,P17,Switch,Evergreen,156,4114,10,641784
+PO00599,Aug,Gurugram,P17,Switch,Alpha,142,4114,4,584188
+PO00600,Aug,Jaipur,P17,Switch,Crown,127,4114,12,522478
+PO00601,Sep,Bhiwadi,P17,Switch,Bharat,139,4114,18,571846
+PO00602,Sep,Gurugram,P17,Switch,Crown,104,4114,18,427856
+PO00603,Sep,Jaipur,P17,Switch,Alpha,120,4114,2,493680
+PO00604,Oct,Bhiwadi,P17,Switch,Alpha,121,4114,10,497794
+PO00605,Oct,Gurugram,P17,Switch,Delta,142,4114,10,584188
+PO00606,Oct,Jaipur,P17,Switch,Bharat,138,4114,16,567732
+PO00607,Nov,Bhiwadi,P17,Switch,Delta,130,4114,15,534820
+PO00608,Nov,Gurugram,P17,Switch,Bharat,126,4114,3,518364
+PO00609,Nov,Jaipur,P17,Switch,Crown,131,4114,10,538934
+PO00610,Dec,Bhiwadi,P17,Switch,Crown,137,4114,13,563618
+PO00611,Dec,Gurugram,P17,Switch,Crown,136,4114,5,559504
+PO00612,Dec,Jaipur,P17,Switch,Crown,133,4114,20,547162
+PO00613,Jan,Bhiwadi,P18,Modem,Bharat,103,1305,20,134415
+PO00614,Jan,Gurugram,P18,Modem,Evergreen,102,1305,11,133110
+PO00615,Jan,Jaipur,P18,Modem,Evergreen,143,1305,7,186615
+PO00616,Feb,Bhiwadi,P18,Modem,Bharat,141,1305,8,184005
+PO00617,Feb,Gurugram,P18,Modem,Crown,128,1305,20,167040
+PO00618,Feb,Jaipur,P18,Modem,Alpha,124,1305,18,161820
+PO00619,Mar,Bhiwadi,P18,Modem,Bharat,143,1305,19,186615
+PO00620,Mar,Gurugram,P18,Modem,Delta,100,1305,18,130500
+PO00621,Mar,Jaipur,P18,Modem,Delta,124,1305,13,161820
+PO00622,Apr,Bhiwadi,P18,Modem,Bharat,115,1305,2,150075
+PO00623,Apr,Gurugram,P18,Modem,Evergreen,147,1305,8,191835
+PO00624,Apr,Jaipur,P18,Modem,Delta,137,1305,11,178785
+PO00625,May,Bhiwadi,P18,Modem,Bharat,107,1305,6,139635
+PO00626,May,Gurugram,P18,Modem,Delta,113,1305,18,147465
+PO00627,May,Jaipur,P18,Modem,Delta,118,1305,13,153990
+PO00628,Jun,Bhiwadi,P18,Modem,Delta,143,1305,18,186615
+PO00629,Jun,Gurugram,P18,Modem,Bharat,105,1305,14,137025
+PO00630,Jun,Jaipur,P18,Modem,Alpha,146,1305,19,190530
+PO00631,Jul,Bhiwadi,P18,Modem,Evergreen,134,1305,6,174870
+PO00632,Jul,Gurugram,P18,Modem,Crown,125,1305,14,163125
+PO00633,Jul,Jaipur,P18,Modem,Alpha,136,1305,16,177480
+PO00634,Aug,Bhiwadi,P18,Modem,Evergreen,114,1305,3,148770
+PO00635,Aug,Gurugram,P18,Modem,Crown,109,1305,2,142245
+PO00636,Aug,Jaipur,P18,Modem,Evergreen,143,1305,5,186615
+PO00637,Sep,Bhiwadi,P18,Modem,Crown,103,1305,18,134415
+PO00638,Sep,Gurugram,P18,Modem,Alpha,127,1305,10,165735
+PO00639,Sep,Jaipur,P18,Modem,Delta,125,1305,2,163125
+PO00640,Oct,Bhiwadi,P18,Modem,Alpha,133,1305,8,173565
+PO00641,Oct,Gurugram,P18,Modem,Evergreen,109,1305,11,142245
+PO00642,Oct,Jaipur,P18,Modem,Bharat,111,1305,3,144855
+PO00643,Nov,Bhiwadi,P18,Modem,Alpha,102,1305,4,133110
+PO00644,Nov,Gurugram,P18,Modem,Evergreen,114,1305,15,148770
+PO00645,Nov,Jaipur,P18,Modem,Alpha,129,1305,10,168345
+PO00646,Dec,Bhiwadi,P18,Modem,Evergreen,123,1305,20,160515
+PO00647,Dec,Gurugram,P18,Modem,Delta,103,1305,7,134415
+PO00648,Dec,Jaipur,P18,Modem,Alpha,115,1305,18,150075
+PO00649,Jan,Bhiwadi,P19,Access Point,Crown,113,3191,4,360583
+PO00650,Jan,Gurugram,P19,Access Point,Delta,117,3191,5,373347
+PO00651,Jan,Jaipur,P19,Access Point,Delta,110,3191,13,351010
+PO00652,Feb,Bhiwadi,P19,Access Point,Bharat,134,3191,5,427594
+PO00653,Feb,Gurugram,P19,Access Point,Evergreen,137,3191,11,437167
+PO00654,Feb,Jaipur,P19,Access Point,Crown,101,3191,4,322291
+PO00655,Mar,Bhiwadi,P19,Access Point,Crown,142,3191,20,453122
+PO00656,Mar,Gurugram,P19,Access Point,Crown,126,3191,14,402066
+PO00657,Mar,Jaipur,P19,Access Point,Evergreen,117,3191,7,373347
+PO00658,Apr,Bhiwadi,P19,Access Point,Alpha,133,3191,5,424403
+PO00659,Apr,Gurugram,P19,Access Point,Evergreen,136,3191,9,433976
+PO00660,Apr,Jaipur,P19,Access Point,Crown,107,3191,11,341437
+PO00661,May,Bhiwadi,P19,Access Point,Delta,109,3191,12,347819
+PO00662,May,Gurugram,P19,Access Point,Crown,114,3191,16,363774
+PO00663,May,Jaipur,P19,Access Point,Bharat,121,3191,20,386111
+PO00664,Jun,Bhiwadi,P19,Access Point,Bharat,142,3191,13,453122
+PO00665,Jun,Gurugram,P19,Access Point,Delta,104,3191,10,331864
+PO00666,Jun,Jaipur,P19,Access Point,Bharat,115,3191,8,366965
+PO00667,Jul,Bhiwadi,P19,Access Point,Delta,128,3191,20,408448
+PO00668,Jul,Gurugram,P19,Access Point,Crown,127,3191,18,405257
+PO00669,Jul,Jaipur,P19,Access Point,Crown,132,3191,11,421212
+PO00670,Aug,Bhiwadi,P19,Access Point,Bharat,144,3191,18,459504
+PO00671,Aug,Gurugram,P19,Access Point,Alpha,136,3191,11,433976
+PO00672,Aug,Jaipur,P19,Access Point,Bharat,108,3191,10,344628
+PO00673,Sep,Bhiwadi,P19,Access Point,Evergreen,124,3191,18,395684
+PO00674,Sep,Gurugram,P19,Access Point,Delta,144,3191,2,459504
+PO00675,Sep,Jaipur,P19,Access Point,Bharat,113,3191,5,360583
+PO00676,Oct,Bhiwadi,P19,Access Point,Alpha,109,3191,14,347819
+PO00677,Oct,Gurugram,P19,Access Point,Crown,107,3191,11,341437
+PO00678,Oct,Jaipur,P19,Access Point,Crown,99,3191,17,315909
+PO00679,Nov,Bhiwadi,P19,Access Point,Evergreen,129,3191,19,411639
+PO00680,Nov,Gurugram,P19,Access Point,Evergreen,127,3191,17,405257
+PO00681,Nov,Jaipur,P19,Access Point,Delta,124,3191,6,395684
+PO00682,Dec,Bhiwadi,P19,Access Point,Bharat,137,3191,7,437167
+PO00683,Dec,Gurugram,P19,Access Point,Bharat,101,3191,3,322291
+PO00684,Dec,Jaipur,P19,Access Point,Evergreen,99,3191,13,315909
+PO00685,Jan,Bhiwadi,P20,Cable Box,Delta,102,728,11,74256
+PO00686,Jan,Gurugram,P20,Cable Box,Crown,125,728,19,91000
+PO00687,Jan,Jaipur,P20,Cable Box,Delta,102,728,17,74256
+PO00688,Feb,Bhiwadi,P20,Cable Box,Alpha,121,728,15,88088
+PO00689,Feb,Gurugram,P20,Cable Box,Bharat,137,728,2,99736
+PO00690,Feb,Jaipur,P20,Cable Box,Alpha,149,728,12,108472
+PO00691,Mar,Bhiwadi,P20,Cable Box,Delta,143,728,15,104104
+PO00692,Mar,Gurugram,P20,Cable Box,Crown,146,728,18,106288
+PO00693,Mar,Jaipur,P20,Cable Box,Delta,116,728,12,84448
+PO00694,Apr,Bhiwadi,P20,Cable Box,Crown,116,728,18,84448
+PO00695,Apr,Gurugram,P20,Cable Box,Delta,101,728,3,73528
+PO00696,Apr,Jaipur,P20,Cable Box,Evergreen,103,728,13,74984
+PO00697,May,Bhiwadi,P20,Cable Box,Bharat,115,728,17,83720
+PO00698,May,Gurugram,P20,Cable Box,Delta,123,728,20,89544
+PO00699,May,Jaipur,P20,Cable Box,Delta,118,728,7,85904
+PO00700,Jun,Bhiwadi,P20,Cable Box,Evergreen,119,728,2,86632
+PO00701,Jun,Gurugram,P20,Cable Box,Alpha,101,728,18,73528
+PO00702,Jun,Jaipur,P20,Cable Box,Delta,108,728,5,78624
+PO00703,Jul,Bhiwadi,P20,Cable Box,Bharat,100,728,20,72800
+PO00704,Jul,Gurugram,P20,Cable Box,Delta,139,728,2,101192
+PO00705,Jul,Jaipur,P20,Cable Box,Crown,142,728,16,103376
+PO00706,Aug,Bhiwadi,P20,Cable Box,Delta,128,728,11,93184
+PO00707,Aug,Gurugram,P20,Cable Box,Delta,126,728,16,91728
+PO00708,Aug,Jaipur,P20,Cable Box,Evergreen,119,728,18,86632
+PO00709,Sep,Bhiwadi,P20,Cable Box,Bharat,103,728,7,74984
+PO00710,Sep,Gurugram,P20,Cable Box,Delta,117,728,11,85176
+PO00711,Sep,Jaipur,P20,Cable Box,Alpha,139,728,16,101192
+PO00712,Oct,Bhiwadi,P20,Cable Box,Evergreen,134,728,13,97552
+PO00713,Oct,Gurugram,P20,Cable Box,Evergreen,107,728,7,77896
+PO00714,Oct,Jaipur,P20,Cable Box,Crown,118,728,3,85904
+PO00715,Nov,Bhiwadi,P20,Cable Box,Evergreen,102,728,11,74256
+PO00716,Nov,Gurugram,P20,Cable Box,Delta,127,728,18,92456
+PO00717,Nov,Jaipur,P20,Cable Box,Alpha,107,728,3,77896
+PO00718,Dec,Bhiwadi,P20,Cable Box,Delta,144,728,16,104832
+PO00719,Dec,Gurugram,P20,Cable Box,Crown,102,728,19,74256
+PO00720,Dec,Jaipur,P20,Cable Box,Bharat,135,728,11,98280
